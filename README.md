@@ -1,5 +1,3 @@
-# DSA-With-Python
-My Data Structures and Algorithms learning journey using Python for placement preparation
 # DSA With Python 🚀
 
 Welcome to my Data Structures and Algorithms learning journey!
